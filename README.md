@@ -1,5 +1,19 @@
 # Meu Metrônomo
 
+<p align="center">
+  <img alt="51%: JavaScript" src="https://img.shields.io/badge/51%25-JavaScript-F7DF1E?style=flat-square">
+  <img alt="38%: HTML" src="https://img.shields.io/badge/38%25-HTML-E34F26?style=flat-square">
+  <img alt="site: Hugo" src="https://img.shields.io/badge/site-Hugo-FF4088?style=flat-square">
+  <img alt="áudio: Web Audio API" src="https://img.shields.io/badge/%C3%A1udio-Web%20Audio%20API-blueviolet?style=flat-square">
+  <img alt="testes: jsdom" src="https://img.shields.io/badge/testes-jsdom-blueviolet?style=flat-square">
+</p>
+<p align="center">
+  <img alt="idiomas: pt-BR · en" src="https://img.shields.io/badge/idiomas-pt--BR%20%C2%B7%20en-informational?style=flat-square">
+  <img alt="execução: estático · nginx" src="https://img.shields.io/badge/execu%C3%A7%C3%A3o-est%C3%A1tico%20%C2%B7%20nginx-informational?style=flat-square">
+  <img alt="licença: proprietária" src="https://img.shields.io/badge/licen%C3%A7a-propriet%C3%A1ria-blue?style=flat-square">
+  <img alt="estágio: produção" src="https://img.shields.io/badge/est%C3%A1gio-produ%C3%A7%C3%A3o-green?style=flat-square">
+</p>
+
 Metrônomo e ferramentas para músicos em https://meumetronomo.com.br — site estático gerado com [Hugo](https://gohugo.io) (versão padrão, sem SASS).
 
 - `hugo.toml` — configuração
