@@ -1,0 +1,20 @@
+# Dependabot (2026-12-06). Alertas de segurança ligados no repositório para tudo, inclusive as dependências
+# Python travadas em requirements-lock.txt (o GitHub só lê arquivos requirements*.txt).
+# Atualização de versão automática só onde o PR do Dependabot fica correto sozinho: GitHub Actions, imagens
+# Docker e npm. Python (lock com hash gerado pelo uv) NÃO entra: o Dependabot mudaria o requirements.txt sem
+# regerar o lock. Alerta de pip = regerar o lock (ver README) num PR. Merge na main = CD do servidor publica.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "06:00"
+      timezone: "America/Sao_Paulo"
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: "deps"
+    groups:
+      github_actions:
+        patterns: ["*"]
