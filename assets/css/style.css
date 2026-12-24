@@ -147,6 +147,9 @@ footer { text-align: center; color: var(--muted); padding: 16px; font-size: .9em
 input[type=range] { accent-color: var(--accent); }
 @media (max-width: 640px) { .cols { grid-template-columns: 1fr; } }
 .fretboard { overflow-x: auto; margin: 8px 0 4px; padding-bottom: 4px; }
-.fretboard svg { display: block; margin: 0 auto; max-width: none; }
+/* braço: ocupa a largura do cartão, até --fb (140% do desenho); no celular fica em 100% e rola, para as notas seguirem legíveis */
+.fretboard svg { display: block; margin: 0 auto; width: 100%; max-width: var(--fb); height: auto; }
+@media (max-width: 800px) { .fretboard svg { width: calc(var(--fb) / 1.4); } }
+#scales { --fb: 1033px; --w: max(100%, min(100vw - 32px, var(--fb) + 34px)); width: var(--w); margin-inline: calc((100% - var(--w)) / 2); } /* 1033px = 15 casas, o padrão; evita CLS */
 .sub { font-size: 1.1em; margin: 24px 0 4px; text-align: center; }
 .meta { color: var(--muted); font-size: .9em; margin-top: -8px; }

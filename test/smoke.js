@@ -193,6 +193,7 @@ console.log('ferramentas: ok');
   assert.equal($('fb-pos').options.length, 7, '5 shapes na 1ª oitava + 1 acima da casa 12 que cabe em 15 casas, + todas');
   $('fb-frets').value = 24; $('fb-frets').dispatchEvent(new win.Event('input'));
   assert.ok([...$('fb-pos').options].some((o) => o.textContent.includes('casa 20–23')), 'shapes até a casa 24');
+  assert.equal($('scales').style.getPropertyValue('--fb'), '1588px', 'cartão alarga para 24 casas');
   $('fb-frets').value = 15; $('fb-frets').dispatchEvent(new win.Event('input'));
   assert.equal($('fretboard').querySelectorAll('circle[fill="var(--accent)"]').length, 8, 'tônicas Lá: 6 cordas × casas 5/17, 0/12, 7, 2/14, 10, 5 → 8');
   $('fb-labels').value = 'degree'; $('fb-labels').dispatchEvent(new win.Event('change'));
