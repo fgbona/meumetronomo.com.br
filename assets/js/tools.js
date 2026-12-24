@@ -365,7 +365,8 @@
           out += `<g opacity="${dim ? 0.18 : 1}"><circle cx="${x}" cy="${y}" r="10.5" fill="${tonic ? 'var(--accent)' : 'var(--card)'}" stroke="${tonic ? 'var(--accent)' : 'currentColor'}" stroke-width="1.3"/><text x="${x}" y="${y + 3.5}" font-size="${label.length > 2 ? 8 : 9.5}" font-weight="700" text-anchor="middle" fill="${tonic ? 'var(--accent-fg)' : 'currentColor'}">${label}</text></g>`;
         }
       });
-      board.innerHTML = `<svg viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="Braço com as notas da escala">${out}</svg>`;
+      $('scales').style.setProperty('--fb', `${Math.round(w * 1.4)}px`); // o cartão alarga até caber o braço a 140% (style.css)
+      board.innerHTML = `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Braço com as notas da escala">${out}</svg>`;
     }
     $('scale-play').onclick = () => { audio(); const t = ctx.currentTime + 0.05; [...notes, notes[0] + 12].forEach((n, i) => tone(midiHz(48 + n), t + i * 0.4, 0.38)); };
     [root, type].forEach((e) => (e.onchange = () => { render(); fretboard(); }));
