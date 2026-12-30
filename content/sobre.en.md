@@ -2,7 +2,7 @@
 title: About Meu Metrônomo
 slug: about
 date: 2026-10-13T10:00:00-03:00
-description: What Meu Metrônomo is, why it exists, how it works under the hood and how to get in touch.
+description: "What Meu Metrônomo is, why this free online metronome exists, how it works under the hood and how to get in touch with questions or ideas."
 sitemap:
   priority: 0.4
   changefreq: monthly

@@ -1,7 +1,7 @@
 ---
 title: "Escalas para guitarra em Guitar Pro (.gp5) para baixar"
 date: 2026-11-10T18:00:00-03:00
-description: "168 arquivos Guitar Pro grátis: escala maior e relativa menor em três notas por corda (3NPS), menor natural, harmônica e melódica, pentatônicas e os sete modos gregos, nos 12 tons. Baixe só os que quiser, um a um."
+description: "168 arquivos Guitar Pro grátis: escalas maiores e menores em três notas por corda, pentatônicas e os sete modos gregos, nos 12 tons. Baixe um a um."
 type: artigo
 sitemap:
   priority: 0.7

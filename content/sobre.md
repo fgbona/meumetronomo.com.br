@@ -1,7 +1,7 @@
 ---
 title: Sobre o Meu Metrônomo
 date: 2026-10-05T15:23:45-03:00
-description: O que é o Meu Metrônomo, por que ele existe, como funciona por dentro e como entrar em contato.
+description: "O que é o Meu Metrônomo, por que ele existe, como funciona por dentro e como entrar em contato para tirar dúvidas, relatar um erro ou sugerir melhorias."
 sitemap:
   priority: 0.4
   changefreq: monthly
