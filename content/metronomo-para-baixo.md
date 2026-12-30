@@ -1,7 +1,7 @@
 ---
 title: Metrônomo para baixo
 date: 2026-11-06T09:00:00-03:00
-description: Como usar o metrônomo no baixo para travar com a bateria, estudar linhas de samba, funk e rock, controlar a duração das notas e tocar à frente ou atrás do tempo.
+description: Metrônomo no baixo: como travar com a bateria, estudar samba, funk e rock, controlar a duração das notas e tocar à frente ou atrás do tempo.
 type: artigo
 ---
 

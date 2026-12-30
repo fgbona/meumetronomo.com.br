@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+# Endereço que o Cloudflare cria para esconder e-mails; responde 404 e não é página
+Disallow: /cdn-cgi/l/
 
 Sitemap: {{ "sitemap.xml" | absURL }}
