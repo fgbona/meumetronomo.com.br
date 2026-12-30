@@ -1,7 +1,7 @@
 ---
 title: Exercícios de subdivisão com metrônomo
 date: 2026-10-30T09:00:00-03:00
-description: Doze exercícios progressivos de subdivisão com metrônomo, de colcheias a sextinas, com troca de figuras, acentos deslocados, pausas e clique nas subdivisões fracas.
+description: Doze exercícios de subdivisão com metrônomo, de colcheias a sextinas, com troca de figuras, acentos deslocados, pausas e clique nas subdivisões fracas.
 type: artigo
 ---
 

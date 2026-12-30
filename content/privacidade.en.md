@@ -2,7 +2,7 @@
 title: Privacy Policy
 slug: privacy
 date: 2026-10-13T10:00:00-03:00
-description: How meumetronomo.com.br handles data, cookies and ads.
+description: "How meumetronomo.com.br handles your data, cookies and ads, what stays stored on your own device and how to contact us with questions."
 sitemap:
   priority: 0.3
   changefreq: yearly

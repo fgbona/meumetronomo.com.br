@@ -1,7 +1,7 @@
 ---
 title: Política de Privacidade
 date: 2026-10-05T10:41:49-03:00
-description: Como o meumetronomo.com.br trata dados, cookies e anúncios.
+description: "Como o meumetronomo.com.br trata os seus dados, os cookies e os anúncios, o que fica guardado no seu aparelho e como falar com a gente."
 sitemap:
   priority: 0.3
   changefreq: yearly

@@ -1,7 +1,7 @@
 ---
 title: Como ganhar velocidade com o metrônomo
 date: 2026-11-20T09:00:00-03:00
-description: Método para tocar mais rápido sem perder limpeza, com o trainer de velocidade do metrônomo, aumentos graduais, explosões curtas e o que fazer quando o BPM trava.
+description: Método para tocar mais rápido sem perder limpeza, com o trainer de velocidade do metrônomo, aumentos graduais e o que fazer quando o BPM trava.
 type: artigo
 ---
 

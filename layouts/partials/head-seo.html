@@ -1,6 +1,8 @@
 {{- $desc := .Description | default site.Params.description -}}
 {{- $en := eq .Language.Lang "en" -}}
 {{- $title := cond .IsHome (printf (cond $en "Free Online Metronome - %s" "Metrônomo Online Grátis - %s") site.Title) (printf "%s - %s" .Title site.Title) -}}
+{{- /* passou do que o Google mostra: sai o nome do site */ -}}
+{{- if gt (strings.RuneCount $title) 70 }}{{ $title = .Title }}{{ end -}}
 <title>{{ $title }}</title>
 <meta name="description" content="{{ $desc }}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
